@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.fullscreen{
+    position: relative;
+    width: 98%;
+    height: 97vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(255, 0, 0, 0.692), rgba(128, 0, 128, 0.703), rgba(0, 0, 255, 0.474), black 95%);
+    border: none;
+    border-radius: 30px;
+}
+.wrapper{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 1;
+    backdrop-filter: blur(100px);
+}
+.connect{
+    display: flex;
+    padding: 14px 50px;
+    border-radius: 30px;
+    z-index: 2;
+    background: black;
+    color: white;
+}
+.connect:hover{
+    background: transparent;
+    color: white;
+    background: rgba(0, 0, 0, 0.33);
+}
+.main{
+    position: relative;
+    width: 98%;
+    height: 97vh;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.87);
+    border: none;
+    border-radius: 30px;
+}
+.nav{
+    padding: 20px;
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 1px solid white;
+}
+.nav i{
+    color: white;
+    font-size: 2em;
+    padding-left: 20px;
+    cursor: pointer;
+}
+.right{
+    color: white;
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+    padding-right: 40px;
+    align-items: center;
+}
+.green{
+    background: rgb(0, 255, 0);
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+}
+.balance-area{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px;
+    border-bottom: 1px solid white;
+}
+.eth-side{
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: last baseline;
+}
+.eth-balance{
+    font-size: 10em;
+    font-family: Impact;
+}
+.eth-side p{
+    font-size: 20px;
+}
+.dollar{
+    color: white;
+    font-size: 1.4em;
+    font-family: serif;
+}
+.buy-n-sell{
+    display: flex;
+    flex-direction: row;
+    gap: 20%;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 30px;
+    color: white;
+}
+.buy, .sell{
+    padding: 20px 40px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0);
+    transition: border 0.4s;
+}
+.buy:hover, .sell:hover{
+    border: 1px solid white;
+    transition: 0.4s;
+}
+.buy i, .sell i{
+    color: white;
+    font-size: 2em;
+}
+#copy-alert{
+    display: none;
+    position: absolute;
+    bottom: 70px;
+    color: white;
+    background: green;
+    padding: 8px 50px;
+    border-radius: 10px;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect Wallet</title>
+    <script src="https://kit.fontawesome.com/b381d2c4e3.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Connect Wallet part!!-->
+    <div class="fullscreen">
+        <div class="connect" id="connect">Connect Wallet</div>
+        <div class="wrapper"></div>
+    </div>
+    <!--The main Crpto side-->
+    <div class="main">
+        <div class="nav">
+            <i></i>
+            <div class="right">
+                <div class="green"></div>
+                <p>Connected</p>
+            </div>
+        </div>
+        <div class="balance-area">
+            <div class="eth-side">
+                <div class="eth-balance"></div>
+                <p>ETH</p>
+            </div>
+            <div class="dollar"></div>
+        </div>
+        <div class="buy-n-sell">
+            <div class="sell">
+                <i class="fa-solid fa-plus"></i>
+                <p>Recieve</p>
+            </div>
+        </div>
+        <p id="copy-alert">Wallet Address copied!</p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.10.0/dist/ethers.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
